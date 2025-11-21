@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jaya Mandal — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#7c3aed;
+      --muted:#9ca3af;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #071022 0%, #0b1630 100%);
+      display:grid;
+      place-items:center;
+      color:#e6eef8;
+      padding:24px;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .card{
+      width:100%;
+      max-width:920px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:16px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6);
+      display:grid;
+      grid-template-columns: 260px 1fr;
+      gap:24px;
+      padding:22px;
+      align-items:center;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    .avatar{
+      height:200px;
+      width:200px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),#06b6d4);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:44px;
+      color:rgba(255,255,255,0.95);
+      letter-spacing:0.6px;
+      box-shadow:0 6px 20px rgba(124,58,237,0.2), inset 0 -6px 24px rgba(255,255,255,0.03);
+    }
+
+    .left{
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      align-items:center;
+    }
+
+    h1{margin:0;font-size:20px}
+    .role{color:var(--muted);font-weight:600;margin-top:4px}
+
+    .right{padding-right:6px}
+    .summary{
+      color:#dbeafe;
+      line-height:1.45;
+      margin-bottom:12px;
+    }
+
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted);border:1px solid rgba(255,255,255,0.03)}
+
+    .links{display:flex;gap:12px;align-items:center;margin-top:8px}
+    a.button{
+      display:inline-flex;gap:10px;align-items:center;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;
+      background:linear-gradient(90deg,var(--accent),#06b6d4);
+      color:white;border:0;box-shadow:0 8px 20px rgba(12,10,30,0.45);
+    }
+
+    .meta{display:flex;gap:12px;flex-direction:column;margin-top:12px}
+    .meta .item{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px}
+
+    .footer{display:flex;gap:12px;margin-top:18px}
+
+    @media (max-width:720px){
+      .card{grid-template-columns:1fr;max-width:460px;padding:16px}
+      .avatar{height:140px;width:140px;font-size:32px}
+    }
+
+    .muted{color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="left">
+      <div class="avatar">JM</div>
+      <div style="text-align:center">
+        <h1>Jaya Mandal</h1>
+        <div class="role">Web Developer</div>
+      </div>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+      </div>
+      <div class="meta">
+        <div class="item"><span class="muted">Location: India</span></div>
+        <div class="item"><a class="muted" href="mailto:jaya@example.com">jaya@example.com</a></div>
+      </div>
+    </section>
+
+    <section class="right">
+      <p class="summary">Main modern, responsive websites banata/banati hoon using clean HTML, CSS aur JavaScript. React aur Node.js ke saath interactive front-ends aur scalable backends bana leti/leta hoon. Design aur performance par focus hota hai — accessible interfaces, fast load times, aur readable code. Open to freelance aur full-time opportunities.</p>
+
+      <div class="links">
+        <a class="button" href="https://www.linkedin.com/in/jaya-mandal-53a65b353?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">View LinkedIn</a>
+      </div>
+
+      <div class="footer">
+        <div class="muted">Available for: Contract · Remote · Full-time</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
